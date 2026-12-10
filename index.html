@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оно тебе надо — аукцион вещей с историей. Лоты недели, честные описания и ставки без обязательств.">
+  <meta name="theme-color" content="#14110f">
+  <title>Оно тебе надо — аукцион вещей с историей</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>лот 001 · печатная машинка «Урал» · 2 400 ₽</span>
+      <span>лот 002 · лампа с зелёным абажуром · 1 100 ₽</span>
+      <span>лот 003 · винил: джаз 1962 · 3 700 ₽</span>
+      <span>лот 004 · стул с плетёным сиденьем · 4 200 ₽</span>
+      <span>лот 005 · плёночная камера · 2 900 ₽</span>
+      <span>лот 006 · телефон с диском · 1 800 ₽</span>
+      <span>лот 001 · печатная машинка «Урал» · 2 400 ₽</span>
+      <span>лот 002 · лампа с зелёным абажуром · 1 100 ₽</span>
+      <span>лот 003 · винил: джаз 1962 · 3 700 ₽</span>
+      <span>лот 004 · стул с плетёным сиденьем · 4 200 ₽</span>
+      <span>лот 005 · плёночная камера · 2 900 ₽</span>
+      <span>лот 006 · телефон с диском · 1 800 ₽</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="shell header__inner">
+      <a class="logo" href="#top" aria-label="Оно тебе надо — на главную">
+        <span class="logo__badge" aria-hidden="true">О</span>
+        <span class="logo__text">оно<br>тебе<br>надо</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#lots">Лоты</a></li>
+          <li><a class="nav__link" href="#how">Как это работает</a></li>
+          <li><a class="nav__link" href="#footer">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="header__cta" href="#lots">Смотреть лоты <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Аукцион вещей с историей</p>
+          <h1 class="hero__title" id="hero-title">
+            Оно<br>
+            тебе<br>
+            <span class="hero__accent">надо</span>
+          </h1>
+          <p class="hero__lead">
+            Вещи, которые уже пожили, но всё ещё хотят быть нужными.
+            Проверяем, описываем честно и передаём в хорошие руки.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--solid" href="#lots">Выбрать лот</a>
+            <a class="button button--line" href="#how">Как это работает</a>
+          </div>
+          <dl class="stats">
+            <div class="stat">
+              <dt class="stat__label">лотов за неделю</dt>
+              <dd class="stat__value">142</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">сделок закрыто</dt>
+              <dd class="stat__value">1 860</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">городов</dt>
+              <dd class="stat__value">27</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-lot" aria-label="Лот дня">
+          <div class="hero-lot__label">лот дня</div>
+          <div class="hero-lot__art" aria-hidden="true">
+            <svg viewBox="0 0 320 260" role="presentation">
+              <rect x="40" y="150" width="240" height="70" rx="10" class="art-ink"></rect>
+              <rect x="58" y="128" width="204" height="34" rx="8" class="art-paper"></rect>
+              <path d="M88 128 96 80h128l8 48" class="art-paper"></path>
+              <path d="M104 80h112" class="art-line"></path>
+              <circle cx="76" cy="170" r="8" class="art-accent"></circle>
+              <circle cx="100" cy="170" r="8" class="art-accent"></circle>
+              <circle cx="124" cy="170" r="8" class="art-accent"></circle>
+              <circle cx="148" cy="170" r="8" class="art-accent"></circle>
+              <circle cx="172" cy="170" r="8" class="art-accent"></circle>
+              <circle cx="196" cy="170" r="8" class="art-accent"></circle>
+              <circle cx="220" cy="170" r="8" class="art-accent"></circle>
+              <circle cx="244" cy="170" r="8" class="art-accent"></circle>
+              <rect x="90" y="196" width="140" height="10" rx="5" class="art-line"></rect>
+              <path d="M40 220h240" class="art-line"></path>
+            </svg>
+          </div>
+          <p class="hero-lot__name">Печатная машинка «Урал», 1974</p>
+          <div class="hero-lot__row">
+            <span class="hero-lot__price">2 400 ₽</span>
+            <span class="hero-lot__time" data-countdown="2026-12-14T20:00:00">до закрытия 3 дня</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="lots" id="lots" aria-labelledby="lots-title">
+      <div class="shell">
+        <div class="section-head">
+          <h2 class="section-title" id="lots-title">Лоты недели</h2>
+          <p class="section-note">Торги закрываются в воскресенье в 20:00. Шаг ставки — 100 ₽.</p>
+        </div>
+
+        <ul class="lot-grid">
+          <li class="lot" data-lot="typewriter" data-price="2400">
+            <div class="lot__media lot__media--paper">
+              <svg viewBox="0 0 200 150" aria-hidden="true">
+                <rect x="26" y="88" width="148" height="40" rx="8" class="art-ink"></rect>
+                <rect x="38" y="74" width="124" height="20" rx="6" class="art-paper"></rect>
+                <path d="M58 74 64 40h72l6 34" class="art-paper"></path>
+                <circle cx="48" cy="100" r="5" class="art-accent"></circle>
+                <circle cx="64" cy="100" r="5" class="art-accent"></circle>
+                <circle cx="80" cy="100" r="5" class="art-accent"></circle>
+                <circle cx="96" cy="100" r="5" class="art-accent"></circle>
+                <circle cx="112" cy="100" r="5" class="art-accent"></circle>
+                <circle cx="128" cy="100" r="5" class="art-accent"></circle>
+                <circle cx="144" cy="100" r="5" class="art-accent"></circle>
+                <rect x="58" y="114" width="84" height="6" rx="3" class="art-line"></rect>
+              </svg>
+            </div>
+            <div class="lot__body">
+              <p class="lot__tag">техника · 1974</p>
+              <h3 class="lot__title">Печатная машинка «Урал»</h3>
+              <p class="lot__text">Рабочая, с родным чехлом и запасной лентой. Для тех, кто любит звук клавиш.</p>
+              <div class="lot__foot">
+                <span class="lot__price" data-price-output>2 400 ₽</span>
+                <button class="bid" type="button" data-bid="100">Ставка +100 ₽</button>
+              </div>
+              <p class="lot__status" data-status hidden>Ваша ставка принята</p>
+            </div>
+          </li>
+
+          <li class="lot" data-lot="lamp" data-price="1100">
+            <div class="lot__media lot__media--mint">
+              <svg viewBox="0 0 200 150" aria-hidden="true">
+                <path d="M70 34h60l22 46H48z" class="art-accent"></path>
+                <path d="M100 80v38" class="art-line"></path>
+                <path d="M72 122h56" class="art-line"></path>
+                <circle cx="100" cy="34" r="7" class="art-paper"></circle>
+                <path d="M88 48h24" class="art-line"></path>
+              </svg>
+            </div>
+            <div class="lot__body">
+              <p class="lot__tag">дом · 1960-е</p>
+              <h3 class="lot__title">Лампа с зелёным абажуром</h3>
+              <p class="lot__text">Металл, стекло, патина времени. Свет тёплый, провод заменён на новый.</p>
+              <div class="lot__foot">
+                <span class="lot__price" data-price-output>1 100 ₽</span>
+                <button class="bid" type="button" data-bid="100">Ставка +100 ₽</button>
+              </div>
+              <p class="lot__status" data-status hidden>Ваша ставка принята</p>
+            </div>
+          </li>
+
+          <li class="lot" data-lot="vinyl" data-price="3700">
+            <div class="lot__media lot__media--peach">
+              <svg viewBox="0 0 200 150" aria-hidden="true">
+                <circle cx="96" cy="78" r="52" class="art-ink"></circle>
+                <circle cx="96" cy="78" r="40" class="art-line"></circle>
+                <circle cx="96" cy="78" r="26" class="art-line"></circle>
+                <circle cx="96" cy="78" r="7" class="art-accent"></circle>
+                <rect x="126" y="26" width="48" height="104" rx="4" class="art-paper"></rect>
+                <path d="M138 48h24M138 62h24M138 76h16" class="art-line"></path>
+              </svg>
+            </div>
+            <div class="lot__body">
+              <p class="lot__tag">музыка · 1962</p>
+              <h3 class="lot__title">Винил: джаз 1962 года</h3>
+              <p class="lot__text">Оригинальное издание, конверт с потёртостями, пластинка без царапин.</p>
+              <div class="lot__foot">
+                <span class="lot__price" data-price-output>3 700 ₽</span>
+                <button class="bid" type="button" data-bid="100">Ставка +100 ₽</button>
+              </div>
+              <p class="lot__status" data-status hidden>Ваша ставка принята</p>
+            </div>
+          </li>
+
+          <li class="lot" data-lot="chair" data-price="4200">
+            <div class="lot__media lot__media--sky">
+              <svg viewBox="0 0 200 150" aria-hidden="true">
+                <path d="M62 38h76v58H62z" class="art-paper"></path>
+                <path d="M52 96h96v18H52z" class="art-accent"></path>
+                <path d="M62 114v18M138 114v18M64 52h72" class="art-line"></path>
+                <path d="M72 60v26M92 60v26M112 60v26M132 60v26" class="art-line"></path>
+              </svg>
+            </div>
+            <div class="lot__body">
+              <p class="lot__tag">мебель · 1950-е</p>
+              <h3 class="lot__title">Стул с плетёным сиденьем</h3>
+              <p class="lot__text">Дуб, ручная работа, крепкий каркас. Собран в мастерской под Екатеринбургом.</p>
+              <div class="lot__foot">
+                <span class="lot__price" data-price-output>4 200 ₽</span>
+                <button class="bid" type="button" data-bid="100">Ставка +100 ₽</button>
+              </div>
+              <p class="lot__status" data-status hidden>Ваша ставка принята</p>
+            </div>
+          </li>
+
+          <li class="lot" data-lot="camera" data-price="2900">
+            <div class="lot__media lot__media--lemon">
+              <svg viewBox="0 0 200 150" aria-hidden="true">
+                <rect x="36" y="46" width="128" height="76" rx="10" class="art-ink"></rect>
+                <rect x="64" y="36" width="40" height="14" rx="4" class="art-paper"></rect>
+                <circle cx="100" cy="84" r="30" class="art-paper"></circle>
+                <circle cx="100" cy="84" r="20" class="art-accent"></circle>
+                <circle cx="100" cy="84" r="10" class="art-ink"></circle>
+                <circle cx="146" cy="62" r="6" class="art-accent"></circle>
+              </svg>
+            </div>
+            <div class="lot__body">
+              <p class="lot__tag">техника · 1980-е</p>
+              <h3 class="lot__title">Плёночная камера «Зенит»</h3>
+              <p class="lot__text">Механика работает, объектив чистый. Плёнка в комплекте — на первый рулон.</p>
+              <div class="lot__foot">
+                <span class="lot__price" data-price-output>2 900 ₽</span>
+                <button class="bid" type="button" data-bid="100">Ставка +100 ₽</button>
+              </div>
+              <p class="lot__status" data-status hidden>Ваша ставка принята</p>
+            </div>
+          </li>
+
+          <li class="lot" data-lot="phone" data-price="1800">
+            <div class="lot__media lot__media--lilac">
+              <svg viewBox="0 0 200 150" aria-hidden="true">
+                <path d="M54 112c0-34 20-62 46-62s46 28 46 62" class="art-paper"></path>
+                <rect x="46" y="108" width="108" height="28" rx="12" class="art-ink"></rect>
+                <circle cx="100" cy="72" r="26" class="art-accent"></circle>
+                <circle cx="100" cy="72" r="6" class="art-paper"></circle>
+                <path d="M100 52v10M120 72h-10M100 92v-10M80 72h10" class="art-line"></path>
+              </svg>
+            </div>
+            <div class="lot__body">
+              <p class="lot__tag">дом · 1970-е</p>
+              <h3 class="lot__title">Телефон с диском</h3>
+              <p class="lot__text">Гудок слышно, диск крутится. Тяжёлая трубка и запах детства в подарок.</p>
+              <div class="lot__foot">
+                <span class="lot__price" data-price-output>1 800 ₽</span>
+                <button class="bid" type="button" data-bid="100">Ставка +100 ₽</button>
+              </div>
+              <p class="lot__status" data-status hidden>Ваша ставка принята</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="shell how__grid">
+        <div class="how__head">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Прозрачно и без сюрпризов</p>
+          <h2 class="section-title" id="how-title">Как это работает</h2>
+          <p class="how__lead">Мы не прячем дефекты и не накручиваем ставки. Всё как на обычном аукционе, только вещи уже с историей.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h3 class="step__title">Смотрите лоты</h3>
+            <p class="step__text">Фотографии без фильтров, честное состояние, известная история. Если у вещи есть скол — он в описании.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h3 class="step__title">Делаете ставку</h3>
+            <p class="step__text">Шаг — 100 ₽. Ставка не обязывает купить: вы платите только за то, что действительно заберёте.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h3 class="step__title">Забираете вещь</h3>
+            <p class="step__text">После закрытия торгов связываем с продавцом, помогаем с упаковкой и передачей в вашем городе.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="Манифест">
+      <div class="shell">
+        <p class="quote__text">«Новое — это хорошо забытое старое. Мы просто помогаем ему найти нового хозяина».</p>
+        <p class="quote__author">команда «Оно тебе надо»</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="shell footer__grid">
+      <div class="footer__brand">
+        <p class="footer__logo">оно тебе надо</p>
+        <p class="footer__note">Аукцион вещей с историей.<br>Екатеринбург, ул. Малышева, 51.</p>
+      </div>
+      <address class="footer__contacts">
+        <a class="footer__link" href="mailto:hello@ono-tebe-nado.ru">hello@ono-tebe-nado.ru</a>
+        <a class="footer__link" href="tel:+73432000000">+7 (343) 200-00-00</a>
+      </address>
+      <div class="footer__nav">
+        <a class="footer__link" href="#lots">Лоты</a>
+        <a class="footer__link" href="#how">Как это работает</a>
+        <a class="footer__link" href="#top">Наверх ↑</a>
+      </div>
+    </div>
+    <div class="shell footer__bottom">
+      <span>© 2026 «Оно тебе надо»</span>
+      <span>Сделано с любовью к старым вещам</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
